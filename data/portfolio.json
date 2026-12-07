@@ -1,0 +1,103 @@
+
+{
+    "personalInfo": {
+        "fullName": "John Vincent Cabatingan",
+        "role": "IT Student & Aspiring Web Developer",
+        "tagline": "Fifth-year BSIT student at Caraga State University with an interest in web development, database management, and learning new technologies.",
+        "about": "I am a fifth-year Bachelor of Science in Information Technology student at Caraga State University. I am building my knowledge through academic activities involving web development, databases, and server configuration.",
+        "profileImage": "images/profile.png"
+    },
+
+    "skills": [
+        {
+            "category": "Web Development",
+            "items": [
+                "Basic HTML",
+                "Basic CSS",
+                "Basic JavaScript"
+            ]
+        },
+        {
+            "category": "Database Management",
+            "items": [
+                "Basic MySQL",
+                "PostgreSQL",
+                "phpMyAdmin"
+            ]
+        },
+        {
+            "category": "Server and Networking",
+            "items": [
+                "Apache",
+                "HAProxy",
+                "VirtualBox"
+            ]
+        }
+    ],
+
+    
+
+"projects": [
+    {
+        "title": "Student Records Viewer",
+        "description": "An academic project that displays student records using JavaScript and JSON.",
+        "image": "images/project1.jpg",
+        "technologies": ["JavaScript", "JSON", "HTML", "CSS"],
+        "link": "https://github.com/classarmor"
+    },
+    {
+        "title": "HAProxy and Apache Load Balancing",
+        "description": "An academic laboratory exercise configuring HAProxy as a load balancer for two Apache web servers.",
+        "image": "images/project2.jpg",
+        "technologies": ["Ubuntu", "HAProxy", "Apache", "VirtualBox"],
+        "link": "https://github.com/classarmor"
+    },
+    {
+        "title": "PHP CRUD API",
+        "description": "An academic exercise exploring basic Create, Read, Update, and Delete operations using PHP.",
+        "image": "images/project3.jpg",
+        "technologies": ["PHP", "MySQL"],
+        "link": "https://github.com/classarmor"
+    },
+    {
+        "title": "Database Management Exercises",
+        "description": "Academic exercises involving SQL queries and relational database management.",
+        "image": "images/project1.jpg",
+        "technologies": ["MySQL", "PostgreSQL", "SQL"],
+        "link": "https://github.com/classarmor"
+
+    }
+    
+]
+
+,
+"education": [
+    {
+        "institution": "Caraga State University",
+        "degree": "Bachelor of Science in Information Technology",
+        "yearLevel": "5th Year",
+        "description": "Currently pursuing a degree in Information Technology, developing knowledge and practical skills in web development, database management, and computer networking."
+    }
+],
+
+"contact": {
+    "email": "johnvincent.cabatingan@carsu.edu.ph",
+    "github": "https://github.com/classarmor",
+    "facebook": "https://www.facebook.com/LiyLiy22"
+},
+
+"socialLinks": [
+    {
+        "name": "GitHub",
+        "url": "https://github.com/classarmor"
+    },
+    {
+        "name": "Facebook",
+        "url": "https://www.facebook.com/LiyLiy22"
+    }
+],
+
+"footer": {
+    "copyright": "© 2026 John Vincent Cabatingan. All Rights Reserved."
+}
+}
