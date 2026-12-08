@@ -69,14 +69,14 @@
         "link": "https://github.com/classarmor"
 
     },
-
     {
-    "title": "JSON Update Test",
-    "description": "A test project demonstrating that new portfolio content can be added through the JSON file without modifying HTML or JavaScript.",
+    "title": "JSON-Driven Personal Portfolio Website",
+    "description": "A responsive personal portfolio website that dynamically displays personal information, skills, education, and projects using JSON and JavaScript.",
     "image": "images/project1.jpg",
-    "technologies": ["HTML", "CSS", "JavaScript", "JSON"],
-    "link": "https://github.com/classarmor"
+    "technologies": ["HTML5", "CSS3", "JavaScript", "JSON"],
+    "link": "https://github.com/classarmor/CABATINGAN_JOHN-VINCENT_AIBR1"
 }
+
     
 ]
 
@@ -86,6 +86,7 @@
         "institution": "Caraga State University",
         "degree": "Bachelor of Science in Information Technology",
         "yearLevel": "5th Year",
+        "year": "2022–Present",
         "description": "Currently pursuing a degree in Information Technology, developing knowledge and practical skills in web development, database management, and computer networking."
     }
 ],
