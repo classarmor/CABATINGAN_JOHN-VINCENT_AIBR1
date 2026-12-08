@@ -66,7 +66,15 @@
         "technologies": ["MySQL", "PostgreSQL", "SQL"],
         "link": "https://github.com/classarmor"
 
-    }
+    },
+
+    {
+    "title": "JSON Update Test",
+    "description": "A test project demonstrating that new portfolio content can be added through the JSON file without modifying HTML or JavaScript.",
+    "image": "images/project1.jpg",
+    "technologies": ["HTML", "CSS", "JavaScript", "JSON"],
+    "link": "https://github.com/classarmor"
+}
     
 ]
 
