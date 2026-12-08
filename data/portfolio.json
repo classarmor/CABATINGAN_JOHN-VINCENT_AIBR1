@@ -3,6 +3,8 @@
     "personalInfo": {
         "fullName": "John Vincent Cabatingan",
         "role": "IT Student & Aspiring Web Developer",
+        "ctaText": "View My Projects",
+        "ctaLink": "#projects",
         "tagline": "Fifth-year BSIT student at Caraga State University with an interest in web development, database management, and learning new technologies.",
         "about": "I am a fifth-year Bachelor of Science in Information Technology student at Caraga State University. I am building my knowledge through academic activities involving web development, databases, and server configuration.",
         "profileImage": "images/profile.png"
