@@ -30,13 +30,17 @@ async function loadPortfolio() {
         "Sorry, the portfolio could not be loaded. Please try again.";
 }
 }
-// DISPLAY HERO SECTION
 function displayHero(personalInfo) {
     document.querySelector("#hero-name").textContent = personalInfo.fullName;
     document.querySelector("#hero-role").textContent = personalInfo.role;
     document.querySelector("#hero-tagline").textContent = personalInfo.tagline;
 
-    document.querySelector(".hero-image img").src = personalInfo.profileImage;
+    const heroButton = document.querySelector("#hero-button");
+    heroButton.textContent = personalInfo.ctaText;
+    heroButton.href = personalInfo.ctaLink;
+
+    const profileImage = document.querySelector(".hero-image img");
+    profileImage.src = personalInfo.profileImage;
 }
 
 // DISPLAY ABOUT ME
@@ -110,6 +114,7 @@ function displayProjects(projects) {
 
 
  // DISPLAY EDUCATION
+
 function displayEducation(education) {
     const educationSection = document.querySelector("#education");
 
@@ -120,12 +125,14 @@ function displayEducation(education) {
             <article class="education-card">
                 <h3>${item.institution}</h3>
                 <p><strong>${item.degree}</strong></p>
+                <p>${item.year}</p>
                 <p>${item.yearLevel}</p>
                 <p>${item.description}</p>
             </article>
         `).join("")}
     `;
 }
+
 
 
 // DISPLAY CONTACT
