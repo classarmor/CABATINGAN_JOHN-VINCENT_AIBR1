@@ -34,8 +34,7 @@ A personal portfolio website that displays my background, skills, academic proje
 - `images/` – Profile and project images
 
 ## GitHub Repository
-To be added after publishing the project.
+https://github.com/classarmor/CABATINGAN_JOHN-VINCENT_AIBR1
 
 ## Live Website
-To be added after deploying through GitHub Pages.
-Portfolio deployment update.
+https://classarmor.github.io/CABATINGAN_JOHN-VINCENT_AIBR1/
