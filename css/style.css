@@ -447,3 +447,20 @@ nav ul li a.active-link {
 body.dark-mode #contact a {
     color: #f0a35e;
 }
+/* KEYBOARD ACCESSIBILITY */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #f0a35e;
+    outline-offset: 4px;
+}
+/* RESPONSIVE OVERFLOW PROTECTION */
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
